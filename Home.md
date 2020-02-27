@@ -42,7 +42,7 @@
     odocsdk.authToken = “XXX”; 
     /* For signUp, you can pass an empty string to setAuthToken. Next time onwards, A valid auth token should be 
     passed here. */
-    odocsdk.authToken = UserDefaults.standard.value(forKey: AUTH_TOKEN) as? String
+    odocsdk.mode = .development
 	```
      ### Optional Prams
 	```Swift
