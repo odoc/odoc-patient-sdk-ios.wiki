@@ -49,7 +49,7 @@
      odocsdk.phoneNumber = “71XXXXXXX”
      odocsdk.firstName = “Damith”
      odocsdk.lastName = “Laksitha”
-      odocsdk.jsonData = “If available”
+     odocsdk.jsonData = “If available”
 	```
 * Open oDoc app
 	```Swift
