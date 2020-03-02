@@ -5,7 +5,7 @@
    * Targets iOS version 10.0 or later
    * Add the pod 
       ```pod
-      pod 'oDocPatientSdk', '~> 1.0.0'
+      pod 'oDocPatientSdk', '~> 1.0'
       ```
 ## How to communicate with oDoc SDK
 * Initialize oDoc SDK through your Application view contoller.
