@@ -10,7 +10,7 @@
 ## How to communicate with oDoc SDK
 * Initialize oDoc SDK through your Application view contoller.
 	```Swift
-	let odocsdk = OdocSdk.shared;
+	let odocsdk = oDocPatientSdk.shared;
 	```
       
 * Call OdocPatientSdk instance.  
