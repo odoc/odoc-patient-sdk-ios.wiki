@@ -5,7 +5,7 @@
    * Targets iOS version 10.0 or later
    * Add the pod 
       ```pod
-      pod 'oDocPatientSdk', '~> Tag'
+      pod 'oDocPatientSdk', '~> 1.0.0'
       ```
 ## How to communicate with oDoc SDK
 * Initialize oDoc SDK through your Application view contoller.
@@ -14,7 +14,7 @@
 	```
       
 * Call OdocPatientSdk instance.  
-	```Java
+	```Swift
 	let sdkVC = try odocsdk.createVC();
 	```
 * Call instance parms 
@@ -26,10 +26,10 @@
 	This Callback can be implemented as follows.
 	```Java 
 	odocsdk.attachDelegate(withSuccess: { response in
-		String token = response[AUTH_TOKEN] as? String;
+		String token = response[Properties.authToken] as? String;
 		/* This token can be saved in any data source for next use. For example, UserDefaults can be used here. */
 
-	    UserDefaults.standard.set(token, forKey: AUTH_TOKEN)
+	    UserDefaults.standard.set(token, forKey: Properties.authToken)
     };
 	```
      Make sure to import followings in order to work with callBack
@@ -49,11 +49,10 @@
      odocsdk.phoneNumber = “71XXXXXXX”
      odocsdk.firstName = “Damith”
      odocsdk.lastName = “Laksitha”
-     odocsdk.jsonData = “If available”
+     odocsdk.jsonData = “”
 	```
 * Open oDoc app
 	```Swift
-     sdkVC.modalPresentationStyle = .fullScreen
      self.present(sdkVC, animated: true)
 	```
 
