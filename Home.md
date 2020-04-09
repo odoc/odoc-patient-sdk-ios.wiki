@@ -26,7 +26,7 @@
 	This Callback can be implemented as follows.
 	```Java 
 	odocsdk.attachDelegate(withSuccess: { response in
-		String token = response[Properties.authToken] as? String;
+		let token = response[Properties.authToken] as? String;
 		/* This token can be saved in any data source for next use. For example, UserDefaults can be used here. */
 
 	    UserDefaults.standard.set(token, forKey: Properties.authToken)
